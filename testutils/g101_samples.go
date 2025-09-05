@@ -427,7 +427,6 @@ import "fmt"
 
 func main() {
 	compareGoogleAPI := "test"
-	if compareGoogleAPI == "AIzajtGS_aJGkoiAmSbXzu9I-1eytAi9Lrlh-vT" {
 		fmt.Println(compareGoogleAPI)
 	}
 }
